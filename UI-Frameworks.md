@@ -23,6 +23,8 @@ Desktop
 | [Semantic UI](http://semantic-ui.com/) | | |
 | [unsemantic](http://unsemantic.com/) | | |
 | [UIkit](http://getuikit.com/) | | |
+| [Amazium](http://www.amazium.co.uk/) | | |
+| [Centurion](http://www.centurionframework.com/) | | |
 
 Mobile
 
@@ -37,4 +39,4 @@ Full Stack
 | Name |
 | ---- |
 | [Mean.io](http://mean.io/) |
-| [Radian](http://radian.io/) | 
+| [Radian](http://radian.io/) |
