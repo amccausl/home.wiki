@@ -2,6 +2,7 @@ Desktop
 
 | Name | AngularJS | no jQuery | Material |
 | ---- | --------- | --------- | -------- |
+| [Angular UI](https://angular-ui.github.io/) | | |
 | [Suave UI](https://github.com/uoziod/suave-ui) | ✓ | ✓ | ✕ |
 | [LumX](http://ui.lumapps.com/) | ✓ | ✕ | ✓ |
 | [Cascade](http://www.cascade-framework.com/) | ✓ | ✓ | ✕ |
@@ -12,11 +13,28 @@ Desktop
 | [Responsive](http://responsivebp.com/) | | |
 | [Schema](http://danmalarkey.github.io/schema/) | | |
 | [InuitCSS](https://github.com/inuitcss/) | | |
+| [Angular Foundation](http://pineconellc.github.io/angular-foundation/) | | |
+| [Modest Grid](http://modestgrid.com/) | | |
+| [Kathamo](http://kathamo.github.io/) | | |
+| [Materialize](http://materializecss.com/) | | |
+| [Angular Material](https://material.angularjs.org/latest/#/) | | |
+| [wee](https://www.weepower.com/) | | |
+| [maxmertkit](http://maxmert.com/) | | |
+| [Semantic UI](http://semantic-ui.com/) | | |
+| [unsemantic](http://unsemantic.com/) | | |
+| [UIkit](http://getuikit.com/) | | |
 
 Mobile
 
 | Name |
 | ---- |
-| Ionic Framework |
+| [Ionic Framework](http://ionicframework.com/) |
 | [Mobile Angular UI](http://mobileangularui.com/) |
+| [AppGyver](http://docs.appgyver.com/) |
 
+Full Stack
+
+| Name |
+| ---- |
+| [Mean.io](http://mean.io/) |
+| [Radian](http://radian.io/) | 
