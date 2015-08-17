@@ -25,6 +25,7 @@ Desktop
 | [UIkit](http://getuikit.com/) | | | |
 | [Amazium](http://www.amazium.co.uk/) | | | |
 | [Centurion](http://www.centurionframework.com/) | | | |
+| [Flexbox Grid](http://flexboxgrid.com/) | | | |
 
 Mobile
 
