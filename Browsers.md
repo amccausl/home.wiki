@@ -1,0 +1,3 @@
+- https://www.waterfoxproject.org/
+- https://vivaldi.com/
+- https://servo.org/
