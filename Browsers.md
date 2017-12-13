@@ -1,3 +1,5 @@
 - https://www.waterfoxproject.org/
 - https://vivaldi.com/
+- https://cliqz.com/en/
+- https://www.brave.com/
 - https://servo.org/
